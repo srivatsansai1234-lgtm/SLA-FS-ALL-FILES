@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore how artificial intelligence can help people create, learn, and make everyday life easier.">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>AI, Made Human</title>
+    <style>
+      :root {
+        --ink: #17213b;
+        --muted: #667085;
+        --accent: #705cf6;
+        --pale: #f5f6fc;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        color: var(--ink);
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
+      }
+
+      .site-nav {
+        background: rgba(255, 255, 255, 0.96);
+        border-bottom: 1px solid #edf0f5;
+      }
+
+      .brand-mark {
+        display: inline-grid;
+        width: 2rem;
+        height: 2rem;
+        margin-right: 0.55rem;
+        place-items: center;
+        border-radius: 0.7rem;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 700;
+      }
+
+      .navbar-brand {
+        color: var(--ink);
+        font-weight: 700;
+        letter-spacing: -0.03em;
+      }
+
+      .nav-link {
+        color: #526078;
+        font-weight: 500;
+      }
+
+      .nav-link:hover,
+      .nav-link:focus {
+        color: var(--accent);
+      }
+
+      .hero {
+        overflow: hidden;
+        background:
+          radial-gradient(ellipse at 85% 20%, rgba(112, 92, 246, 0.22), transparent 36%),
+          #111a31;
+        color: #fff;
+      }
+
+      .hero-content {
+        padding-top: 6.5rem;
+        padding-bottom: 6.5rem;
+      }
+
+      .eyebrow {
+        color: #a99cff;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .hero h1 {
+        max-width: 650px;
+        font-size: clamp(2.8rem, 6vw, 5rem);
+        font-weight: 700;
+        letter-spacing: -0.06em;
+        line-height: 1.04;
+      }
+
+      .hero-copy {
+        max-width: 530px;
+        color: #c4cadd;
+        font-size: 1.12rem;
+        line-height: 1.8;
+      }
+
+      .btn-accent {
+        border: 0;
+        background: var(--accent);
+        color: #fff;
+        font-weight: 600;
+      }
+
+      .btn-accent:hover,
+      .btn-accent:focus {
+        background: #5d49e5;
+        color: #fff;
+      }
+
+      .hero-image-wrap {
+        position: relative;
+      }
+
+      .hero-image {
+        width: 100%;
+        max-height: 470px;
+        object-fit: cover;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 1.5rem;
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.28);
+      }
+
+      .section-space {
+        padding-top: 5.5rem;
+        padding-bottom: 5.5rem;
+      }
+
+      .section-title {
+        font-weight: 700;
+        letter-spacing: -0.045em;
+      }
+
+      .section-copy {
+        max-width: 650px;
+        color: var(--muted);
+        font-size: 1.05rem;
+        line-height: 1.8;
+      }
+
+      .feature-card {
+        height: 100%;
+        overflow: hidden;
+        border: 1px solid #e9ebf2;
+        border-radius: 1rem;
+        background: #fff;
+        box-shadow: 0 12px 35px rgba(23, 33, 59, 0.05);
+      }
+
+      .feature-image {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+      }
+
+      .feature-card .card-body {
+        padding: 1.5rem;
+      }
+
+      .feature-card h3 {
+        font-size: 1.25rem;
+        font-weight: 700;
+      }
+
+      .feature-card p {
+        margin-bottom: 0;
+        color: var(--muted);
+        line-height: 1.75;
+      }
+
+      .upload-panel {
+        border: 1px solid #e7e8f3;
+        border-radius: 1rem;
+        background: #fff;
+        box-shadow: 0 14px 45px rgba(23, 33, 59, 0.06);
+      }
+
+      .form-control:focus {
+        border-color: #a79bff;
+        box-shadow: 0 0 0 0.25rem rgba(112, 92, 246, 0.16);
+      }
+
+      footer {
+        background: #111a31;
+        color: #c4cadd;
+      }
+
+      @media (max-width: 767.98px) {
+        .hero-content {
+          padding-top: 4.5rem;
+          padding-bottom: 4.5rem;
+        }
+
+        .section-space {
+          padding-top: 4rem;
+          padding-bottom: 4rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar site-nav py-3" aria-label="Main navigation">
+      <div class="container d-flex flex-wrap justify-content-between gap-2">
+        <a class="navbar-brand d-flex align-items-center me-3" href="#home">
+          <span class="brand-mark" aria-hidden="true">A</span>
+          AI, Made Human
+        </a>
+        <div class="nav d-flex align-items-center">
+          <a class="nav-link px-2 px-sm-3" href="#ideas">Ideas</a>
+          <a class="nav-link px-2 px-sm-3" href="#everyday">Everyday AI</a>
+          <a class="nav-link px-2 px-sm-3" href="#explore">Explore</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container">
+          <div class="row align-items-center gx-4 gx-lg-5 gy-5 hero-content">
+            <div class="col-lg-6">
+              <p class="eyebrow mb-3">People first. Possibilities next.</p>
+              <h1 class="mb-4">A smarter future starts with a human idea.</h1>
+              <p class="hero-copy mb-4">
+                Artificial intelligence is changing how we create, learn, and solve problems.
+                Discover the technology—and the people—shaping what comes next.
+              </p>
+              <a class="btn btn-accent btn-lg rounded-pill px-4" href="#ideas">Discover what’s possible</a>
+            </div>
+            <div class="col-lg-6">
+              <div class="hero-image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85"
+                  class="hero-image"
+                  alt="Abstract visualization of artificial intelligence"
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="ideas">
+        <div class="container">
+          <div class="mb-5">
+            <p class="eyebrow mb-2">From big ideas to daily tools</p>
+            <h2 class="section-title display-5 mb-3">AI is already part of our world.</h2>
+            <p class="section-copy mb-0">
+              The most useful technology does more than impress. It helps people make progress,
+              express ideas, and spend more time on what matters.
+            </p>
+          </div>
+          <div class="row g-4">
+            <div class="col-md-6">
+              <article class="card feature-card">
+                <img
+                  src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1000&q=85"
+                  class="feature-image"
+                  alt="Colorful digital lights representing emerging technology"
+                  loading="lazy"
+                >
+                <div class="card-body">
+                  <h3>New ways to create</h3>
+                  <p>AI tools can help turn a first thought into a draft, a design, or a fresh direction to explore.</p>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6" id="everyday">
+              <article class="card feature-card">
+                <img
+                  src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1000&q=85"
+                  class="feature-image"
+                  alt="Friendly robot representing AI-powered everyday technology"
+                  loading="lazy"
+                >
+                <div class="card-body">
+                  <h3>Help with everyday tasks</h3>
+                  <p>From smart assistants to helpful recommendations, AI can make common tasks simpler and more personal.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-space" id="explore" style="background: var(--pale);">
+        <div class="container">
+          <div class="row align-items-center gx-4 gx-lg-5 gy-5">
+            <div class="col-lg-6">
+              <p class="eyebrow mb-2">A small interactive element</p>
+              <h2 class="section-title display-6 mb-3">Choose a file to get started.</h2>
+              <p class="section-copy mb-0">
+                This sample file picker lets you select a file from your device. It stays in your browser;
+                this page does not upload or process it.
+              </p>
+            </div>
+            <div class="col-lg-6">
+              <div class="upload-panel p-4 p-md-5">
+                <label for="fileUpload" class="form-label fw-semibold">Select a file</label>
+                <input class="form-control" type="file" id="fileUpload" name="fileUpload">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="py-4">
+      <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+        <span class="fw-semibold">AI, Made Human</span>
+        <span>Thoughtful technology. Better possibilities.</span>
+      </div>
+    </footer>
+  </body>
+</html>
